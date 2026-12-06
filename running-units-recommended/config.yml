@@ -1,0 +1,27 @@
+meta:
+  version: 1.0.0
+config-sparse:
+  modules:
+    running-units:
+      config:
+        macemen:
+          running:
+            general:
+              contents:
+                suggested-value: true
+        slingers:
+          running:
+            general:
+              contents:
+                suggested-value: true
+        slaves:
+          running:
+            general:
+              contents:
+                suggested-value: true
+        spearmen:
+          running:
+            general:
+              contents:
+                suggested-value: true
+  plugins: {}

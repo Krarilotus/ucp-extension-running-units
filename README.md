@@ -35,3 +35,10 @@ All support is welcome!
 
 If you have PayPal:
 [!["Support me on Ko-Fi"](https://raw.githubusercontent.com/gynt/ucp-extension-running-units/main/module/locale/kofi_button_red.png)](https://ko-fi.com/kofigynt)
+
+## Vanilla and Recommended
+
+The module lives in `module/`. Every unit walks as in the original game until its switch is
+on. Two plugins in this repository form the Running Units family in the launcher:
+`running-units-recommended` (offered first) lets macemen, slingers, slaves and spearmen run and
+keeps the AI rules, `running-units-vanilla` keeps every switch off.

@@ -1,0 +1,16 @@
+name: running-units-recommended
+display-name: Running Units Recommended
+author: gynt & Krarilotus
+version: 1.0.0
+type: plugin
+game:
+- SHC==1.41
+- SHCE==1.41
+family:
+- name: running-units
+meta:
+  version: 1.0.0
+dependencies:
+  framework: ^3.0.8
+  frontend: '>=1.0.17 <2.0.0'
+  running-units: ^1.0.4
