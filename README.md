@@ -31,7 +31,7 @@ languages. Running Units requires framework 3.0.8.
 ## Support
 All support is welcome!
 
-[!["Buy Me A Coffee"](https://raw.githubusercontent.com/gynt/ucp-extension-running-units/main/locale/orange_img.webp)](https://www.buymeacoffee.com/gynt)
+[!["Buy Me A Coffee"](https://raw.githubusercontent.com/gynt/ucp-extension-running-units/main/module/locale/orange_img.webp)](https://www.buymeacoffee.com/gynt)
 
 If you have PayPal:
-[!["Support me on Ko-Fi"](https://raw.githubusercontent.com/gynt/ucp-extension-running-units/main/locale/kofi_button_red.png)](https://ko-fi.com/kofigynt)
+[!["Support me on Ko-Fi"](https://raw.githubusercontent.com/gynt/ucp-extension-running-units/main/module/locale/kofi_button_red.png)](https://ko-fi.com/kofigynt)
